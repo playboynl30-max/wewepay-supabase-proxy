@@ -1,5 +1,10 @@
+
 {
   "rewrites": [
+    {
+      "source": "/realtime/:path*",
+      "destination": "https://brwejckvrixzrxuevjkx.supabase.co/realtime/:path*"
+    },
     {
       "source": "/:path*",
       "destination": "https://brwejckvrixzrxuevjkx.supabase.co/:path*"
