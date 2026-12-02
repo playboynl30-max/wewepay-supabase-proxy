@@ -1,6 +1,15 @@
-
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/realtime-ws.js": {
+      "maxDuration": 300
+    }
+  },
   "rewrites": [
+    {
+      "source": "/realtime/v1/websocket",
+      "destination": "/api/realtime-ws"
+    },
     {
       "source": "/realtime/:path*",
       "destination": "https://brwejckvrixzrxuevjkx.supabase.co/realtime/:path*"
