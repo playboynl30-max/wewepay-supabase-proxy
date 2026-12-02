@@ -12,7 +12,7 @@ const wss = new WebSocketServer({ server });
 
 wss.on('connection', (clientWs, req) => {
   const incomingUrl = new URL(req.url || '/realtime/v1/websocket', 'https://localhost');
-  const upstreamUrl = ${SUPABASE_WSS_ORIGIN}/realtime/v1/websocket${incomingUrl.search};
+  const upstreamUrl = SUPABASE_WSS_ORIGIN + '/realtime/v1/websocket' + incomingUrl.search;
   const protocols = req.headers['sec-websocket-protocol'];
 
   const upstreamWs = new WebSocket(
